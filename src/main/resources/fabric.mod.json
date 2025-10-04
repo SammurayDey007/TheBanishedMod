@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "thebanished",
+  "version": "${version}",
+  "name": "The Banished",
+  "description": "A mod that adds a banishment ritual system using player essence.",
+  "authors": ["SamurayDey", "JuneyFS"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/thebanished/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.messiahofdoom.thebanished.client.TheBanishedModDataGenerator"
+    ],
+    "client": [
+      "com.messiahofdoom.thebanished.client.TheBanishedModClient"
+    ],
+    "main": [
+      "com.messiahofdoom.thebanished.TheBanishedMod"
+    ]
+  },
+  "mixins": [
+    "thebanished.mixins.json",
+    {
+      "config": "thebanished.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

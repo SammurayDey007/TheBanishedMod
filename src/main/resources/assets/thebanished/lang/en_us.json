@@ -1,0 +1,18 @@
+{
+    "itemGroup.thebanished.banished": "The Banished",
+    "item.thebanished.player_essence": "Player Essence",
+    "item.thebanished.mob_essence": "Mob Essence",
+    "block.thebanished.banishment_altar": "Banishment Altar",
+    "enchantment.thebanished.banishment": "Banishment",
+    "enchantment.thebanished.banishment.desc": "Banishes players when hit",
+    "enchantment.thebanished.ban": "Ban",
+    "enchantment.thebanished.ban.desc": "Bans players when hit",
+    "enchantment.thebanished.extraction": "Extraction",
+    "enchantment.thebanished.extraction.desc": "Extracts player essence when hit",
+    "item.thebanished.essence_sword": "Essence Sword",
+    "item.thebanished.obsidianextractor" : "Obsidian Extractor",
+    "item.thebanished.unbanishing_crystal" : "Crystal of Return",
+    "item.thebanished.player_essence_shard" : "Player Essence Shard",
+    "block.thebanished.forge_of_destiny" : "Forge Of Destiny",
+    "item.thebanished.smithing_hammer" : "The Smithing Hammer"
+} 

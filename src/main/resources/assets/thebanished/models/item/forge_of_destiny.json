@@ -1,0 +1,9 @@
+{
+	"parent": "thebanished:block/forge_of_destiny",
+	"display": {
+		"gui": {
+			"rotation": [20, -30, 0],
+			"translation": [0, 1, 0]
+		}
+	}
+}

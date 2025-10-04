@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSO",
+    "LGL",
+    "ONC"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "G": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "L": {
+      "item": "minecraft:golden_apple"
+    },
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "S": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "result": {
+    "item": "thebanished:unbanishing_crystal",
+    "count": 1
+  }
+}

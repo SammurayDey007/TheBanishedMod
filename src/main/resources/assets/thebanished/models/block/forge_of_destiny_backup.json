@@ -1,0 +1,70 @@
+{
+	"parent": "block/block",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "block/crying_obsidian",
+		"1": "block/obsidian",
+		"2": "block/blackstone",
+		"3": "block/blackstone_top",
+		"5": "block/gilded_blackstone",
+		"particle": "block/crying_obsidian"
+	},
+	"elements": [
+		{
+			"from": [4, 0, 2],
+			"to": [12, 2, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 2]},
+			"color": 8,
+			"faces": {
+				"north": {"uv": [0, 0, 8, 2], "texture": "#3"},
+				"east": {"uv": [0, 0, 12, 2], "texture": "#3"},
+				"south": {"uv": [0, 0, 8, 2], "texture": "#3"},
+				"west": {"uv": [0, 0, 12, 2], "texture": "#3"},
+				"up": {"uv": [0, 0, 8, 12], "texture": "#3"},
+				"down": {"uv": [0, 0, 8, 12], "texture": "#2"}
+			}
+		},
+		{
+			"from": [6, 1, 8],
+			"to": [10, 8, 11],
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [6, 3, 8]},
+			"color": 7,
+			"faces": {
+				"north": {"uv": [0, 0, 4, 7], "texture": "#5"},
+				"east": {"uv": [0, 0, 3, 7], "texture": "#5"},
+				"south": {"uv": [0, 0, 4, 7], "texture": "#5"},
+				"west": {"uv": [0, 0, 3, 7], "texture": "#5"},
+				"up": {"uv": [0, 0, 4, 3], "texture": "#5"},
+				"down": {"uv": [0, 0, 4, 3], "texture": "#5"}
+			}
+		},
+		{
+			"from": [5.5, 6, 7],
+			"to": [10.5, 9, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 6, 7]},
+			"color": 9,
+			"faces": {
+				"north": {"uv": [0, 0, 5, 3], "texture": "#0"},
+				"east": {"uv": [0, 0, 7, 3], "texture": "#0"},
+				"south": {"uv": [0, 0, 5, 3], "texture": "#0"},
+				"west": {"uv": [0, 0, 7, 3], "texture": "#0"},
+				"up": {"uv": [0, 0, 5, 7], "texture": "#5"},
+				"down": {"uv": [0, 0, 5, 7], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.5, 9, 0],
+			"to": [12.5, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 9, 0]},
+			"color": 9,
+			"faces": {
+				"north": {"uv": [0, 0, 9, 7], "texture": "#0"},
+				"east": {"uv": [0, 0, 16, 7], "texture": "#0"},
+				"south": {"uv": [0, 0, 9, 7], "texture": "#0"},
+				"west": {"uv": [0, 0, 16, 7], "texture": "#0"},
+				"up": {"uv": [0, 0, 9, 16], "texture": "#1"},
+				"down": {"uv": [0, 0, 9, 16], "texture": "#1"}
+			}
+		}
+	]
+}
